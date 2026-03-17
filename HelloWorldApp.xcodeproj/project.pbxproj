@@ -9,8 +9,6 @@
 /* Begin PBXBuildFile section */
 		AABB000000000000000000F1 /* HelloWorldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E1 /* HelloWorldApp.swift */; };
 		AABB000000000000000000F3 /* ScreenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E3 /* ScreenViewModel.swift */; };
-		AABB000000000000000000FC /* ScreenContentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000EC /* ScreenContentViewModel.swift */; };
-		AABB000000000000000000FD /* ScreenContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000ED /* ScreenContent.swift */; };
 		AABB000000000000000000F4 /* ScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E4 /* ScreenView.swift */; };
 		AABB000000000000000000F5 /* HomePageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E5 /* HomePageViewModel.swift */; };
 		AABB000000000000000000F6 /* HomePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E6 /* HomePageView.swift */; };
@@ -25,8 +23,6 @@
 		AABB000000000000000000D0 /* HelloWorldApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloWorldApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AABB000000000000000000E1 /* HelloWorldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelloWorldApp.swift; sourceTree = "<group>"; };
 		AABB000000000000000000E3 /* ScreenViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenViewModel.swift; sourceTree = "<group>"; };
-		AABB000000000000000000EC /* ScreenContentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenContentViewModel.swift; sourceTree = "<group>"; };
-		AABB000000000000000000ED /* ScreenContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenContent.swift; sourceTree = "<group>"; };
 		AABB000000000000000000E4 /* ScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenView.swift; sourceTree = "<group>"; };
 		AABB000000000000000000E5 /* HomePageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageViewModel.swift; sourceTree = "<group>"; };
 		AABB000000000000000000E6 /* HomePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageView.swift; sourceTree = "<group>"; };
@@ -68,28 +64,10 @@
 			isa = PBXGroup;
 			children = (
 				AABB000000000000000000E1 /* HelloWorldApp.swift */,
-				AABB000000000000000000A5 /* Screens */,
 				AABB000000000000000000B4 /* features */,
 				AABB000000000000000000EB /* Assets.xcassets */,
 			);
 			path = HelloWorldApp;
-			sourceTree = "<group>";
-		};
-		AABB000000000000000000A5 /* Screens */ = {
-			isa = PBXGroup;
-			children = (
-				AABB000000000000000000A9 /* ScreenContent */,
-			);
-			path = Screens;
-			sourceTree = "<group>";
-		};
-		AABB000000000000000000A9 /* ScreenContent */ = {
-			isa = PBXGroup;
-			children = (
-				AABB000000000000000000EC /* ScreenContentViewModel.swift */,
-				AABB000000000000000000ED /* ScreenContent.swift */,
-			);
-			path = ScreenContent;
 			sourceTree = "<group>";
 		};
 		AABB000000000000000000B4 /* features */ = {
@@ -221,9 +199,7 @@
 			files = (
 				AABB000000000000000000F1 /* HelloWorldApp.swift in Sources */,
 				AABB000000000000000000F3 /* ScreenViewModel.swift in Sources */,
-				AABB000000000000000000FC /* ScreenContentViewModel.swift in Sources */,
-				AABB000000000000000000FD /* ScreenContent.swift in Sources */,
-				AABB000000000000000000F4 /* ScreenView.swift in Sources */,
+					AABB000000000000000000F4 /* ScreenView.swift in Sources */,
 				AABB000000000000000000F5 /* HomePageViewModel.swift in Sources */,
 				AABB000000000000000000F6 /* HomePageView.swift in Sources */,
 				AABB000000000000000000F7 /* CoordinatorX.swift in Sources */,

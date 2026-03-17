@@ -1,6 +1,6 @@
 import SwiftUI
 
-struct HomePageView: ScreenContent {
+struct HomePageView: View {
     @ObservedObject var viewModel: HomePageViewModel
 
     var body: some View {
@@ -20,6 +20,6 @@ struct HomePageView: ScreenContent {
         }
         .padding()
         .navigationTitle("Home")
-        .background(renderNavigationLinks())
+        .background(viewModel.onCreateNavigationLinks())
     }
 }
