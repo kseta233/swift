@@ -69,7 +69,7 @@
 			children = (
 				AABB000000000000000000E1 /* HelloWorldApp.swift */,
 				AABB000000000000000000A5 /* Screens */,
-				AABB000000000000000000A8 /* Coordinators */,
+				AABB000000000000000000B4 /* features */,
 				AABB000000000000000000EB /* Assets.xcassets */,
 			);
 			path = HelloWorldApp;
@@ -78,8 +78,6 @@
 		AABB000000000000000000A5 /* Screens */ = {
 			isa = PBXGroup;
 			children = (
-				AABB000000000000000000A6 /* Screen */,
-				AABB000000000000000000A7 /* HomePage */,
 				AABB000000000000000000A9 /* ScreenContent */,
 			);
 			path = Screens;
@@ -94,28 +92,62 @@
 			path = ScreenContent;
 			sourceTree = "<group>";
 		};
-		AABB000000000000000000A6 /* Screen */ = {
+		AABB000000000000000000B4 /* features */ = {
 			isa = PBXGroup;
 			children = (
-				AABB000000000000000000E3 /* ScreenViewModel.swift */,
-				AABB000000000000000000E4 /* ScreenView.swift */,
+				AABB000000000000000000B5 /* HomePage */,
+				AABB000000000000000000B8 /* DetailPage */,
 			);
-			path = Screen;
+			path = features;
 			sourceTree = "<group>";
 		};
-		AABB000000000000000000A7 /* HomePage */ = {
+		AABB000000000000000000B5 /* HomePage */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000B6 /* Screens */,
+				AABB000000000000000000B7 /* Coordinators */,
+			);
+			path = HomePage;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000B6 /* Screens */ = {
 			isa = PBXGroup;
 			children = (
 				AABB000000000000000000E5 /* HomePageViewModel.swift */,
 				AABB000000000000000000E6 /* HomePageView.swift */,
 			);
-			path = HomePage;
+			path = Screens;
 			sourceTree = "<group>";
 		};
-		AABB000000000000000000A8 /* Coordinators */ = {
+		AABB000000000000000000B7 /* Coordinators */ = {
 			isa = PBXGroup;
 			children = (
 				AABB000000000000000000EA /* HomePageCoordinator.swift */,
+			);
+			path = Coordinators;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000B8 /* DetailPage */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000B9 /* Screens */,
+				AABB000000000000000000BA /* Coordinators */,
+			);
+			path = DetailPage;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000B9 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000E3 /* ScreenViewModel.swift */,
+				AABB000000000000000000E4 /* ScreenView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000BA /* Coordinators */ = {
+			isa = PBXGroup;
+			children = (
 				AABB000000000000000000E7 /* CoordinatorX.swift */,
 				AABB000000000000000000E8 /* CoordinatorY.swift */,
 				AABB000000000000000000E9 /* CoordinatorZ.swift */,
