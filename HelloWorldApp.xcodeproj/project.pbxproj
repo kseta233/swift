@@ -1,0 +1,324 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AABB000000000000000000F1 /* HelloWorldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E1 /* HelloWorldApp.swift */; };
+		AABB000000000000000000F3 /* ScreenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E3 /* ScreenViewModel.swift */; };
+		AABB000000000000000000FC /* ScreenContentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000EC /* ScreenContentViewModel.swift */; };
+		AABB000000000000000000FD /* ScreenContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000ED /* ScreenContent.swift */; };
+		AABB000000000000000000F4 /* ScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E4 /* ScreenView.swift */; };
+		AABB000000000000000000F5 /* HomePageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E5 /* HomePageViewModel.swift */; };
+		AABB000000000000000000F6 /* HomePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E6 /* HomePageView.swift */; };
+		AABB000000000000000000F7 /* CoordinatorX.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E7 /* CoordinatorX.swift */; };
+		AABB000000000000000000F8 /* CoordinatorY.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E8 /* CoordinatorY.swift */; };
+		AABB000000000000000000F9 /* CoordinatorZ.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000E9 /* CoordinatorZ.swift */; };
+		AABB000000000000000000FA /* HomePageCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000EA /* HomePageCoordinator.swift */; };
+		AABB000000000000000000FB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AABB000000000000000000EB /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AABB000000000000000000D0 /* HelloWorldApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloWorldApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AABB000000000000000000E1 /* HelloWorldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelloWorldApp.swift; sourceTree = "<group>"; };
+		AABB000000000000000000E3 /* ScreenViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenViewModel.swift; sourceTree = "<group>"; };
+		AABB000000000000000000EC /* ScreenContentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenContentViewModel.swift; sourceTree = "<group>"; };
+		AABB000000000000000000ED /* ScreenContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenContent.swift; sourceTree = "<group>"; };
+		AABB000000000000000000E4 /* ScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenView.swift; sourceTree = "<group>"; };
+		AABB000000000000000000E5 /* HomePageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageViewModel.swift; sourceTree = "<group>"; };
+		AABB000000000000000000E6 /* HomePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageView.swift; sourceTree = "<group>"; };
+		AABB000000000000000000E7 /* CoordinatorX.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatorX.swift; sourceTree = "<group>"; };
+		AABB000000000000000000E8 /* CoordinatorY.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatorY.swift; sourceTree = "<group>"; };
+		AABB000000000000000000E9 /* CoordinatorZ.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatorZ.swift; sourceTree = "<group>"; };
+		AABB000000000000000000EA /* HomePageCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageCoordinator.swift; sourceTree = "<group>"; };
+		AABB000000000000000000EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AABB000000000000000000B2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AABB000000000000000000A0 /* root */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000A3 /* HelloWorldApp */,
+				AABB000000000000000000A2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000A2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000D0 /* HelloWorldApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000A3 /* HelloWorldApp */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000E1 /* HelloWorldApp.swift */,
+				AABB000000000000000000A5 /* Screens */,
+				AABB000000000000000000A8 /* Coordinators */,
+				AABB000000000000000000EB /* Assets.xcassets */,
+			);
+			path = HelloWorldApp;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000A5 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000A6 /* Screen */,
+				AABB000000000000000000A7 /* HomePage */,
+				AABB000000000000000000A9 /* ScreenContent */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000A9 /* ScreenContent */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000EC /* ScreenContentViewModel.swift */,
+				AABB000000000000000000ED /* ScreenContent.swift */,
+			);
+			path = ScreenContent;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000A6 /* Screen */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000E3 /* ScreenViewModel.swift */,
+				AABB000000000000000000E4 /* ScreenView.swift */,
+			);
+			path = Screen;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000A7 /* HomePage */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000E5 /* HomePageViewModel.swift */,
+				AABB000000000000000000E6 /* HomePageView.swift */,
+			);
+			path = HomePage;
+			sourceTree = "<group>";
+		};
+		AABB000000000000000000A8 /* Coordinators */ = {
+			isa = PBXGroup;
+			children = (
+				AABB000000000000000000EA /* HomePageCoordinator.swift */,
+				AABB000000000000000000E7 /* CoordinatorX.swift */,
+				AABB000000000000000000E8 /* CoordinatorY.swift */,
+				AABB000000000000000000E9 /* CoordinatorZ.swift */,
+			);
+			path = Coordinators;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AABB000000000000000000B0 /* HelloWorldApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AABB000000000000000000C1 /* Build configuration list for PBXNativeTarget "HelloWorldApp" */;
+			buildPhases = (
+				AABB000000000000000000B1 /* Sources */,
+				AABB000000000000000000B2 /* Frameworks */,
+				AABB000000000000000000B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HelloWorldApp;
+			productName = HelloWorldApp;
+			productReference = AABB000000000000000000D0 /* HelloWorldApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AABB000000000000000000AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = AABB000000000000000000C0 /* Build configuration list for PBXProject "HelloWorldApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AABB000000000000000000A0;
+			productRefGroup = AABB000000000000000000A2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AABB000000000000000000B0 /* HelloWorldApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AABB000000000000000000B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AABB000000000000000000FB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AABB000000000000000000B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AABB000000000000000000F1 /* HelloWorldApp.swift in Sources */,
+				AABB000000000000000000F3 /* ScreenViewModel.swift in Sources */,
+				AABB000000000000000000FC /* ScreenContentViewModel.swift in Sources */,
+				AABB000000000000000000FD /* ScreenContent.swift in Sources */,
+				AABB000000000000000000F4 /* ScreenView.swift in Sources */,
+				AABB000000000000000000F5 /* HomePageViewModel.swift in Sources */,
+				AABB000000000000000000F6 /* HomePageView.swift in Sources */,
+				AABB000000000000000000F7 /* CoordinatorX.swift in Sources */,
+				AABB000000000000000000F8 /* CoordinatorY.swift in Sources */,
+				AABB000000000000000000F9 /* CoordinatorZ.swift in Sources */,
+				AABB000000000000000000FA /* HomePageCoordinator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AABB000000000000000000C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AABB000000000000000000C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		AABB000000000000000000C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.HelloWorldApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AABB000000000000000000C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.HelloWorldApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AABB000000000000000000C0 /* Build configuration list for PBXProject "HelloWorldApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABB000000000000000000C2 /* Debug */,
+				AABB000000000000000000C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AABB000000000000000000C1 /* Build configuration list for PBXNativeTarget "HelloWorldApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABB000000000000000000C4 /* Debug */,
+				AABB000000000000000000C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AABB000000000000000000AA /* Project object */;
+}
